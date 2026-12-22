@@ -77,6 +77,8 @@ details.alltools[open]>summary::after{content:"▴";color:var(--accent-text)}
 }
 
 /* ---------- Icon Ctrl ---------- */
+.about{display:flex;flex-direction:column;gap:8px;max-width:80ch}
+.about p{margin:0;font-size:var(--t-body);line-height:1.5;color:var(--ink)}
 .views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:-5px}
 .views button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:13px 21px;border-radius:13px;border:1px solid var(--strong);background:transparent;color:var(--soft);cursor:pointer;font:inherit}
 .views button b{font-size:var(--t-body);font-weight:600;letter-spacing:.08em;color:var(--ink)}
