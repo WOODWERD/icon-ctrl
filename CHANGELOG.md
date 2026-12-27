@@ -2,6 +2,9 @@
 
 What changed in each version of Icon Ctrl, newest first. Versions are x-numbers while Icon Ctrl is a public beta.
 
+## Site · 2026-12-27
+- The All WOODWERD tools menu now sorts the tools by what you want to do: track, label, print, review, control or plan. It's in larger type, and it adds Trace Ctrl, Grid Ctrl, WOODWERD Loop, Redline Ctrl and the Support-free library.
+
 ## x0.0.12 · 2026-12-21
 - A new Hardware group that shows every fastener and small part in one place, with 27 new icons. Bolts and screws: Hex bolt (`bolt`), Carriage bolt (`bolt-carriage`), Eye bolt (`bolt-eye`), U-bolt (`bolt-u`), Socket cap screw (`screw-socket`), Set screw (`screw-set`), Screw hook (`screw-hook`) and Threaded rod (`threaded-rod`). Nuts and washers: Hex nut (`nut-hex`), Wing nut (`nut-wing`), Cap nut (`nut-cap`), T-nut (`nut-t`), Threaded insert (`threaded-insert`) and Washer (`washer`). Nails, staples and rivets: Nail (`nail`), Nail strip (`nail-strip`), Staples (`staples`) and Rivet (`rivet`). Anchors: Wall anchor (`anchor`), Toggle bolt (`anchor-toggle`), Wedge anchor (`anchor-wedge`) and Drywall anchor (`anchor-drywall`). Pins, clips and ties: Cotter pin (`cotter-pin`), Retaining ring (`retaining-ring`), Spring (`spring`), Cable tie (`cable-tie`) and Hose clamp (`hose-clamp`).
 - Screws (`screw`), Machine screw (`screw-machine`), Self-drilling screw (`screw-self-drilling`), Nuts and bolts (`nut`) and Hardware (`hardware`) move from Consumables to Hardware. Their keys are the same, so lists that use them are untouched.
