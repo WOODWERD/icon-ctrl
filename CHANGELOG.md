@@ -3,6 +3,9 @@
 What changed in each version of Icon Ctrl, newest first. Versions are x-numbers while Icon Ctrl is a public beta.
 
 ## Site · 2026-12-27
+- The All WOODWERD tools menu lists Know Tools, guides to using hand tools correctly.
+
+## Site · 2026-12-27
 - The All WOODWERD tools menu lists Tool Profiles, the shared library of tool profiles.
 
 ## Site · 2026-12-27
