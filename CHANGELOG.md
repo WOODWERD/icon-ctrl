@@ -2,6 +2,9 @@
 
 What changed in each version of Icon Ctrl, newest first. Versions are x-numbers while Icon Ctrl is a public beta.
 
+## Site · 2026-12-29
+- Know Tools moved to Know it, a new group in the All WOODWERD tools menu.
+
 ## Site · 2026-12-28
 - The page's title says what the tool is for, so searches can find it.
 
