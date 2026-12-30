@@ -56,6 +56,8 @@
  "anchor-toggle": "anchor",
  "anchor-wedge": "anchor",
  "anchor-drywall": "anchor",
+ "clamp-corner": "clamp",
+ "pliers-pump": "pliers",
  "screw-lag": "screw",
  "screw-drywall": "screw",
  "tape-duct": "tape",

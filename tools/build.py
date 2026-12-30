@@ -22,7 +22,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GROUPS = ['Power, cutting', 'Power, shaping', 'Power, drill and drive', 'Shop and site', 'Plumbing and electrical',
-          'Test and measure', 'Electronics', 'Desk', 'Everyday', 'Health', 'Photo and video', 'Radio', 'Outdoor', 'Hand tools', 'Hardware', 'Consumables', 'Kits', 'Shop places']
+          'Test and measure', 'Electronics', 'Desk', 'Everyday', 'Health', 'Photo and video', 'Radio', 'Outdoor', 'Automotive', 'Hand tools', 'Hardware', 'Consumables', 'Kits', 'Shop places']
 TRADEMARKS = {'domino', 'rotex', 'systainer', 'sortainer', 'packout', 'tstak', 'quick-grip', 'gopro', 'osmo', 'gorillapod', 'speedlite',
               'allen', 'nyloc', 'nylok', 'pop', 'tapcon', 'molly', 'ty-rap', 'tyrap'}
 PNGS = [('22.7mm-300dpi', 268, False), ('10mm-300dpi', 118, False), ('10mm-203dpi', 80, True)]

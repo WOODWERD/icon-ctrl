@@ -2,6 +2,11 @@
 
 What changed in each version of Icon Ctrl, newest first. Versions are x-numbers while Icon Ctrl is a public beta.
 
+## x0.0.13 · 2026-12-29
+- 21 new icons for shop labels. Hand tools: Hand tools (`hand-tools`), Paint brush (`paint-brush`), Paint roller (`paint-roller`), Hawk (`hawk`), Notched trowel (`trowel`), Putty knife (`putty-knife`), Corner clamp (`clamp-corner`), Water pump pliers (`pliers-pump`), Hand riveter (`rivet-gun`) and Drill jig (`drill-jig`). Hardware: Hinge (`hinge`) and Knock-down connector (`furniture-connector`). Consumables: Shims (`shims`). Shop and site: Vacuum nozzle (`vacuum-nozzle`) and Paint spray gun (`spray-gun`). Plumbing and electrical: Propane torch (`torch`).
+- A new Automotive group, after Outdoor, with five of the new icons: Jumper cables (`jumper-cables`), Car battery charger (`car-battery-charger`), Trailer hitch (`trailer-hitch`), Ratchet strap (`ratchet-strap`) and Trim removal tool (`trim-tool`).
+- Two of the new icons are variants that fall back to their family where a tool has no room for them: Corner clamp to Clamp and Water pump pliers to Pliers.
+- The set now has 285 icons. No icons changed or withdrawn.
 ## Site · 2026-12-29
 - The All WOODWERD tools menu lists Know 3D Printing under Know it, in place of the Support-free library.
 
